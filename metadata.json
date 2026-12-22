@@ -1,0 +1,6 @@
+{
+  "name": "client-intake-bot",
+  "description": "Config-driven WhatsApp client intake and appointment booking starter for Ugandan service businesses on Graph API v27.0.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,56 @@
+{
+  "business_name": "Kampala Smiles Dental Clinic",
+  "business_type": "dental_clinic",
+  "location": "Plot 14, Acacia Avenue, Kololo, Kampala",
+  "timezone": "Africa/Kampala",
+  "currency": "UGX",
+  "owner_phone": "+256772100200",
+  "reception_phone": "+256701300400",
+  "services": [
+    {
+      "id": "dental_checkup",
+      "name": "Dental Checkup & Consultation",
+      "duration_min": 30,
+      "fee_ugx": 50000
+    },
+    {
+      "id": "teeth_cleaning",
+      "name": "Scaling & Polishing (Cleaning)",
+      "duration_min": 45,
+      "fee_ugx": 120000
+    },
+    {
+      "id": "tooth_filling",
+      "name": "Composite Tooth Filling",
+      "duration_min": 60,
+      "fee_ugx": 150000
+    },
+    {
+      "id": "tooth_extraction",
+      "name": "Simple Tooth Extraction",
+      "duration_min": 45,
+      "fee_ugx": 100000
+    }
+  ],
+  "working_hours": {
+    "monday": "08:30 - 18:00",
+    "tuesday": "08:30 - 18:00",
+    "wednesday": "08:30 - 18:00",
+    "thursday": "08:30 - 18:00",
+    "friday": "08:30 - 18:00",
+    "saturday": "09:00 - 15:00",
+    "sunday": "Closed"
+  },
+  "available_slots": [
+    "2026-12-23 09:00",
+    "2026-12-23 10:00",
+    "2026-12-23 11:30",
+    "2026-12-23 14:00",
+    "2026-12-23 16:00",
+    "2026-12-24 09:30",
+    "2026-12-24 10:00",
+    "2026-12-24 15:00",
+    "2026-12-26 10:00",
+    "2026-12-26 12:00"
+  ]
+}
